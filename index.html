@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Crumb Notes | A home cook's recipes, photos and advice</title>
+  <meta name="description" content="Recipes I found, what I made, and what I would tell you before you try. A home cook's notebook." />
+  <meta name="theme-color" content="#0b1124" />
+  <meta property="og:title" content="Crumb Notes" />
+  <meta property="og:description" content="Cooked at home, written down. Photos, recipes and advice." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Crumb Notes, back to top">Crumb Notes</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#dishes">The dishes</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="pill pill--nav" href="mailto:hello@crumbnotes.example?subject=A%20recipe%20to%20try">Send a recipe</a>
+  </header>
+
+  <main id="top">
+    <section class="stage" id="stage" aria-label="A Sunday morning from 5:30 to 8:30: the street lightens and the kitchen window fills with cakes">
+      <div class="stage__pin">
+        <div class="stage__copy">
+          <h1>Cooked at home,<br />written down.</h1>
+          <p>Recipes I found, what I made, and what I would do differently. Scroll to bake along.</p>
+        </div>
+        <div class="hud" id="hud" role="status">
+          <div class="hud__clock" id="clock">5:30</div>
+          <div class="hud__body">
+            <strong id="step-title">A recipe worth trying</strong>
+            <span id="step-text">Found one last night. Butter is already out of the fridge.</span>
+          </div>
+          <div class="hud__bar"><i id="bar"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dishes" id="dishes">
+      <div class="wrap">
+        <div class="dishes__head">
+          <h2 data-reveal>Things I have cooked,<br />and what I would tell you first.</h2>
+          <p data-reveal style="--i:1">Each one started as a recipe I found. Open a card for the recipe I used and the advice I wish I had been given.</p>
+        </div>
+        <ul class="grid" id="grid"></ul>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about__grid">
+        <div>
+          <h2 data-reveal>About this kitchen.</h2>
+          <p data-reveal style="--i:1">I cook for fun, mostly at weekends, mostly from recipes I find online or in books. This is where I keep the photos and the lessons. Lately it has been a lot of cake.</p>
+          <p data-reveal style="--i:2">Got a recipe you think I should try? Send it over.</p>
+          <a class="pill pill--ink" data-reveal style="--i:3" href="mailto:hello@crumbnotes.example?subject=A%20recipe%20to%20try">Send a recipe</a>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+      <div class="sheet__scroll" data-lenis-prevent>
+        <button class="sheet__close" id="sheet-close" aria-label="Close">Close</button>
+        <div class="sheet__img" id="sheet-img"></div>
+        <div class="sheet__body">
+          <p class="sheet__meta" id="sheet-meta"></p>
+          <h3 id="sheet-title"></h3>
+          <h4>The recipe</h4>
+          <div class="sheet__text" id="sheet-recipe"></div>
+          <p class="sheet__link" id="sheet-link"></p>
+          <h4>What I would tell you</h4>
+          <div class="sheet__text" id="sheet-advice"></div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__mark" id="mark" aria-hidden="true"><span id="mark-text">Crumb Notes</span></div>
+    <p class="foot__line">Crumb Notes. Cooked at home, written down.</p>
+  </footer>
+</body>
+</html>
