@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Lemon drizzle loaf",
+    "date": "December 2026",
+    "image": null,
+    "source": "Example recipe",
+    "sourceUrl": "",
+    "recipe": "Replace this with the recipe you used: ingredients, times and temperatures. Or just paste a link in sourceUrl.",
+    "advice": "Example advice. Pour the syrup over while the cake is still warm so it soaks in.",
+    "tags": ["cake"],
+    "sample": true
+  },
+  {
+    "title": "Chocolate fudge cake",
+    "date": "November 2026",
+    "image": null,
+    "source": "Example recipe",
+    "sourceUrl": "",
+    "recipe": "Your recipe goes here.",
+    "advice": "Example advice. Line the tins well and let the cake cool fully before icing.",
+    "tags": ["cake"],
+    "sample": true
+  },
+  {
+    "title": "Carrot cake",
+    "date": "October 2026",
+    "image": null,
+    "source": "Example recipe",
+    "sourceUrl": "",
+    "recipe": "Your recipe goes here.",
+    "advice": "Example advice. Grate the carrots finely and use cold cream cheese for the frosting.",
+    "tags": ["cake"],
+    "sample": true
+  }
+]
